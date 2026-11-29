@@ -6,7 +6,7 @@
 
 ## サイト情報
 
-- [新着記事一覧](https://rentalloungeomiya.com/): 全177本。10件ずつのページャー式
+- [新着記事一覧](https://rentalloungeomiya.com/): 全180本。10件ずつのページャー式
 - [月別アーカイブ](https://rentalloungeomiya.com/archive.html): 公開月ごとの一覧
 - [運営者情報](https://rentalloungeomiya.com/about.html): 運営主体・編集方針・免責
 - [現代を生きる"睡眠力"診断（無料）](https://shindan.rentalloungeomiya.com/): 8領域の設問に答えると夜の行動タイプが判定される自社診断。記事内のCTAはすべてここへ向かう
@@ -60,6 +60,9 @@
 
 ## 睡眠グッズ
 
+- [超音波式の加湿器は寝室で使っても大丈夫？ — 厚労省の注意と、白い跡・結露を避ける使い方](https://rentalloungeomiya.com/articles/choonpa-kashitsuki.html): 水を粒のまま飛ばすので、容器の菌も一緒に出るおそれ。厚労省は毎日の水替えと洗浄を求め、加熱式は低リスクとする。
+- [ニトリの湯たんぽ、何時間温かい？ — お湯・電気の蓄熱・レンジの4種類を比較](https://rentalloungeomiya.com/articles/nitori-yutanpo.html): 保温時間はどれも6〜7時間で、差は温め方。蓄熱式は約15分で1回約2.1円、お湯の2Lは1,990円でいちばん安い。
+- [無印良品の湯たんぽ、大・中・小はどれを選ぶ？ — 3サイズの容量と大きさ、カバーの合わせ方](https://rentalloungeomiya.com/articles/muji-yutanpo.html): 大2.3L・中1.2L・小630mlの3サイズで、カバーは別売り。布団を温めるなら大か中、カバー込み1,580円から。
 - [Amazonブラックフライデーで安い睡眠・あたため寝具 — 11/28時点でセール中を確かめた13点](https://rentalloungeomiya.com/articles/amazon-black-friday-2026.html): 11/28時点でセール表示を確かめた13点。BAKUNEの掛け布団、電気毛布、靴下からスマートリングまで。
 - [ニトリの電気ひざ掛け、いま買えるのはどれ？ — Nウォームは販売終了。いま買えるUSB式2点とコンセント式の代わり](https://rentalloungeomiya.com/articles/nitori-denki-hizakake.html): ニトリのNウォームUSBブランケットは販売終了。いまニトリネットで買える電気ひざ掛けと、コンセント式の代わりを整理した。
 - [ニトリの足元ヒーター、電気代が安いのはどれ？ — 5機種を1時間の電気代で比較。最安はひざ掛け付きのHH01](https://rentalloungeomiya.com/articles/nitori-ashimoto-heater.html): ニトリで買える足元ヒーター5機種を電気代で比べた。最安はひざ掛け付きHH01で1時間約1.3円。用途別の選び方も。
