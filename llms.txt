@@ -6,7 +6,7 @@
 
 ## サイト情報
 
-- [新着記事一覧](https://rentalloungeomiya.com/): 全181本。10件ずつのページャー式
+- [新着記事一覧](https://rentalloungeomiya.com/): 全182本。10件ずつのページャー式
 - [月別アーカイブ](https://rentalloungeomiya.com/archive.html): 公開月ごとの一覧
 - [運営者情報](https://rentalloungeomiya.com/about.html): 運営主体・編集方針・免責
 - [現代を生きる"睡眠力"診断（無料）](https://shindan.rentalloungeomiya.com/): 8領域の設問に答えると夜の行動タイプが判定される自社診断。記事内のCTAはすべてここへ向かう
@@ -60,6 +60,7 @@
 
 ## 睡眠グッズ
 
+- [ニトリにオイルヒーターはある？ — いまの売り場と、代わりに買える2台](https://rentalloungeomiya.com/articles/nitori-oil-heater.html): ニトリネットの暖房売り場にオイルヒーターは見当たらず。代わりに選べる2台と、1時間あたりの電気代の目安を整理。
 - [パネルヒーターをつけたまま寝てもいい？ — 足元用と部屋用で説明書の書き方が違う](https://rentalloungeomiya.com/articles/panel-heater-shinshitsu.html): NITEは電気ストーブと同じ扱いで、寝るときは切るよう呼びかけ。足元用は説明書が就寝中の使用を禁止。
 - [超音波式の加湿器は寝室で使っても大丈夫？ — 厚労省の注意と、白い跡・結露を避ける使い方](https://rentalloungeomiya.com/articles/choonpa-kashitsuki.html): 水を粒のまま飛ばすので、容器の菌も一緒に出るおそれ。厚労省は毎日の水替えと洗浄を求め、加熱式は低リスクとする。
 - [ニトリの湯たんぽ、何時間温かい？ — お湯・電気の蓄熱・レンジの4種類を比較](https://rentalloungeomiya.com/articles/nitori-yutanpo.html): 保温時間はどれも6〜7時間で、差は温め方。蓄熱式は約15分で1回約2.1円、お湯の2Lは1,990円でいちばん安い。
