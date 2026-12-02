@@ -6,7 +6,7 @@
 
 ## サイト情報
 
-- [新着記事一覧](https://rentalloungeomiya.com/): 全182本。10件ずつのページャー式
+- [新着記事一覧](https://rentalloungeomiya.com/): 全183本。10件ずつのページャー式
 - [月別アーカイブ](https://rentalloungeomiya.com/archive.html): 公開月ごとの一覧
 - [運営者情報](https://rentalloungeomiya.com/about.html): 運営主体・編集方針・免責
 - [現代を生きる"睡眠力"診断（無料）](https://shindan.rentalloungeomiya.com/): 8領域の設問に答えると夜の行動タイプが判定される自社診断。記事内のCTAはすべてここへ向かう
@@ -122,6 +122,7 @@
 
 ## ガジェットニュース
 
+- [スクリーンタイムを自分で解除してしまうときは — パスコードを人に預けるか、鍵を物にするか](https://rentalloungeomiya.com/articles/screen-time-jibun-kaijo.html): パスコードを自分が知っている限り、制限はつい延長してしまう。家族に預ける方法とタグで解除する方法を比較。
 - [SOXAI RING XのKickstarterは1億5,721万円で終了 — 締め切り後もレイトプレッジで申し込める。1台44,600円](https://rentalloungeomiya.com/articles/soxai-ring-x-late-pledge.html): 終了後もレイトプレッジで1台44,600円。申し込み時にすぐ請求され、変更・キャンセルはできない。
 - [SOXAI RING Xの価格はいくら？ Kickstarterの支援プランを日本円で比較。締め切りは10月10日23:59](https://rentalloungeomiya.com/articles/soxai-ring-x-kakaku.html): 公開プランは1台43,300円から、2台なら1台40,300円。届くのは2027年5〜7月、締め切りは10月10日。
 - [RingConn Gen 2 Airは睡眠記録に十分？ Gen 3との差額25,000円で何が変わるか](https://rentalloungeomiya.com/articles/ringconn-gen2-air-gen3-sleep.html): 睡眠の基本項目ならAirも候補。呼吸パターン・充電方式・夜のフィット感から、Gen 3との差額25,000円を考えます。
