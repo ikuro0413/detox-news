@@ -6,7 +6,7 @@
 
 ## サイト情報
 
-- [新着記事一覧](https://rentalloungeomiya.com/): 全186本。10件ずつのページャー式
+- [新着記事一覧](https://rentalloungeomiya.com/): 全187本。10件ずつのページャー式
 - [月別アーカイブ](https://rentalloungeomiya.com/archive.html): 公開月ごとの一覧
 - [運営者情報](https://rentalloungeomiya.com/about.html): 運営主体・編集方針・免責
 - [現代を生きる"睡眠力"診断（無料）](https://shindan.rentalloungeomiya.com/): 8領域の設問に答えると夜の行動タイプが判定される自社診断。記事内のCTAはすべてここへ向かう
@@ -60,6 +60,7 @@
 
 ## 睡眠グッズ
 
+- [リライブシャツを着てはいけない人はいる？ — 販売元の注意書きと添付文書を読んだ。心臓・妊娠は相談](https://rentalloungeomiya.com/articles/relive-shirt-kiteha-ikenai.html): リライブシャツを着てはいけない人は？販売元の注意書きと添付文書を読み、心臓・妊娠・肌の扱いを整理した。
 - [BAKUNE（バクネ）の布団の値段はいくら？ — 7種類×サイズ別の価格と、いま安く買える場所](https://rentalloungeomiya.com/articles/bakune-futon-nedan.html): BAKUNEの掛け布団7種類をサイズ別の価格で一覧に。公式・Amazon・楽天のどこが今安いかも比べた。
 - [ニトリにオイルヒーターはある？ — いまの売り場と、代わりに買える2台](https://rentalloungeomiya.com/articles/nitori-oil-heater.html): ニトリネットの暖房売り場にオイルヒーターは見当たらず。代わりに選べる2台と、1時間あたりの電気代の目安を整理。
 - [パネルヒーターをつけたまま寝てもいい？ — 足元用と部屋用で説明書の書き方が違う](https://rentalloungeomiya.com/articles/panel-heater-shinshitsu.html): NITEは電気ストーブと同じ扱いで、寝るときは切るよう呼びかけ。足元用は説明書が就寝中の使用を禁止。
