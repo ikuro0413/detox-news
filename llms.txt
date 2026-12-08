@@ -14,8 +14,8 @@
 ## AIとの付き合い方
 
 - [「だれでもAI」が勝手に入っていた？ — ソフトバンクの無料AI体験。消し方と自動更新の注意点](https://rentalloungeomiya.com/articles/daredemo-ai.html): ソフトバンクの無料AI体験で、Androidの5G LABが自動で置き換わったもの。消してよいが特典の自動更新に注意。
-- [インスタの「AIコンテンツ（AI情報）」ラベルとは — 生成AIを使っていないのに付く理由と、消せるかどうか](https://rentalloungeomiya.com/articles/insta-ai-content-label.html): 生成AIを使っていなくても編集アプリの印で付くことがある。自動で付いたラベルを外す手順は案内されていない。
-- [LINEのAI（Agent i）を消す方法 — ボタンは2タップで消えるが30日で戻る。ずっと消す方法](https://rentalloungeomiya.com/articles/line-ai-kesu.html): トーク画面のAIは2タップで消えるが30日で戻る。ずっと消す手順はなく、消し直しと有料プランの確認が要る。
+- [インスタの「AIコンテンツ（AI情報）」ラベルとは — AIを使っていないのに付く理由と、外せるか](https://rentalloungeomiya.com/articles/insta-ai-content-label.html): 生成AIを使っていなくても編集アプリの印で付くことがある。自動で付いたラベルを外す手順は案内されていない。
+- [LINEのAI（Agent i）を消す方法 — 返信提案・日程調整は2タップで消える。ただし30日で戻る](https://rentalloungeomiya.com/articles/line-ai-kesu.html): トーク画面のAIは2タップで消えるが30日で戻る。ずっと消す手順はなく、消し直しと有料プランの確認が要る。
 - [Android AutoのGeminiは、Googleアシスタントに戻せる？ — ほとんどの人は戻せない。「OK Google」オフと会話の止め方](https://rentalloungeomiya.com/articles/android-auto-gemini.html): アシスタントには戻せず、車もGeminiに。「OK Google」を切れば、必要なときだけボタンで呼び出せる。
 - [Yahoo!検索のAI（Agent i）は消せる？ — 検索窓のボタンと先頭の「AI回答」を止める設定はない。代わりにできること](https://rentalloungeomiya.com/articles/yahoo-agent-i-kesu.html): 検索設定で外せるのはAI入力補助だけ。Agent iのボタンとAI回答に消す項目はない。LINEは30日だけ非表示。
 - [「AIアシスタントくん」が勝手に入っていた？ — 正体と、入った経緯の確かめ方。消す前に有料プランを止める順番](https://rentalloungeomiya.com/articles/ai-assistant-kun.html): ChatGPT公式ではない日本語AIチャット。購入履歴で入手日を確かめ、削除の前にサブスクを解約する。
@@ -167,15 +167,15 @@
 - [ドパガキの由来と元ネタ いつから使われ始めたか。Xの投稿と検索の推移でたどる](https://rentalloungeomiya.com/articles/dopagaki-yurai.html): 元ネタとされる2024年12月のポストに略語は出てこない。Xで月11件から30万件へ、検索の山は9月中旬。
 - [学校でスマホを取り上げると成績は上がるのか — 授業中の使用は61%→13%に減ったが、点数はほぼ動かなかった](https://rentalloungeomiya.com/articles/gakko-sumaho-kinshi.html): 全米約5,000校のポーチ導入を検証したら、授業中の私的利用は61%→13%。それでもテストの点はほとんど動かなかった。
 - [GTOに「ドパガキ」が登場 — 第6話で描かれた"2倍速世代"は誰のことか。言葉の意味と、大人が笑えない理由](https://rentalloungeomiya.com/articles/dopagaki-gto.html): ネットスラングが『GTO』第6話でゴールデンに進出。放送後に検索が急増した言葉の意味と、大人が笑えない理由。
-- [ドパるとは — 意味と使い方・例文。「ドパい」「ドパ舌」など派生語ファミリーも整理](https://rentalloungeomiya.com/articles/doparu.html): 「気づいたら2時間ショート動画見てた。完全にドパってる」——SNSでこんな言い回しを見かけて、意味を確かめに来た人がこの記事の読者だと思います。先に言うと、あなたの推測はほぼ合っています。
+- [ドパるとは — 「ドパってる」の意味と例文。ドパい・ドパ舌との違いも](https://rentalloungeomiya.com/articles/doparu.html): 「気づいたら2時間ショート動画見てた。完全にドパってる」——SNSでこんな言い回しを見かけて、意味を確かめに来た人がこの記事の読者だと思います。先に言うと、あなたの推測はほぼ合っています。
 - [全国学力テストが示した「SNS・動画時間と学力」 — 利用時間が長い子ほど学力が低い傾向。93万人調査で一貫](https://rentalloungeomiya.com/articles/gakuryoku-chousa-sumaho.html): 2026年4月23日、小学6年生と中学3年生のほぼ全員を対象にした全国学力・学習状況調査が実施されました。参加したのは小6が約93万人、中3が約86万人。
 - [大人のドパガキ — 「ガキ」じゃない年齢で心当たりがある人へ。夜だけ症状が出る理由と現実解](https://rentalloungeomiya.com/articles/dopagaki-otona.html): 日付が変わっている。明日は7時に起きないといけない。指はもう10分前から同じ動きだけを繰り返していて、画面に何が流れているのかもよく覚えていない。それでも止まらない。
-- [ドパ廃とは — 意味と使い方、ドパガキとの違い。自虐で終わらせない抜け出し方の入口まで](https://rentalloungeomiya.com/articles/dopahai.html): 「おれドパガキ通り越してドパ廃だわ」。TikTokやX（旧Twitter)で、こんな自虐が伸びています。ドパガキ（ドーパミン中毒のガキ）の流行に続いて広がり始めたのが、このドパ廃です。
+- [ドパ廃とは — 「ドーパミン中毒の廃人」。ドパガキとの違いと派生語](https://rentalloungeomiya.com/articles/dopahai.html): 「おれドパガキ通り越してドパ廃だわ」。TikTokやX（旧Twitter)で、こんな自虐が伸びています。ドパガキ（ドーパミン中毒のガキ）の流行に続いて広がり始めたのが、このドパ廃です。
 - [ドーパミンデトックスは効果ある？意味ない？ — 提唱者の真意と、科学的根拠の現在地](https://rentalloungeomiya.com/articles/dopamine-detox-kouka.html): 「ドーパミンデトックスで人生が変わった」という体験談と、「あれは似非科学」という専門家の批判。検索すると両方が出てきて、結局どっちなんだ？となるのがこのテーマです。結論を先に言うと、どちらも半分正しい。
 - [スマホなし旅行のすすめ — 不便さが観光に変わる理由と、失敗しない準備リスト](https://rentalloungeomiya.com/articles/sumaho-nashi-ryoko.html): 地図アプリなし、レビューなし、乗換案内なし。スマホを家や駅のロッカーに置いて出かける「スマホなし旅行」が、Z世代を中心に静かに広がっています。アテンション・デトックスの実践としては最も思い切った形です。
 - [アテンション・デトックスとは — Z世代に広がる「見られ疲れ」対策と、今夜からできる始め方](https://rentalloungeomiya.com/articles/attention-detox.html): SNSを一番使いこなしているはずのZ世代が、いま自分からSNSと距離を取り始めています。テレビの情報番組でも特集されるようになったこの動き、キーワードは「アテンション・デトックス」。
 - [ドーパミンデトックスのやり方 — ドーパミン断食は何をするのか、効く部分と誤解を分ける](https://rentalloungeomiya.com/articles/dopamine-detox.html): 「ドーパミンデトックス」「ドーパミン断食」という言葉を聞いたことがあるでしょうか。
-- [ドパガキとは — 意味と由来、「ドパ廃」との違い、大人にも刺さる理由](https://rentalloungeomiya.com/articles/dopagaki.html): 「おれ完全にドパガキだわ」。最近、若い世代のSNSでこんな自虐を見かけるようになりました。ドパガキ＝「ドーパミン中毒のガキ」の略。
+- [ドパガキとは — 意味は「ドーパミン中毒のガキ」。由来と悪口で使っていいか](https://rentalloungeomiya.com/articles/dopagaki.html): 「おれ完全にドパガキだわ」。最近、若い世代のSNSでこんな自虐を見かけるようになりました。ドパガキ＝「ドーパミン中毒のガキ」の略。
 - [昼寝は何分がベスト？ — 15〜20分と言われる理由と、寝すぎて逆にだるくなる境界線](https://rentalloungeomiya.com/articles/hirune-nanpun.html): 昼休みに少し眠って、午後スッキリ働きたい。でも以前、昼寝から起きたら逆に頭がぼんやりして、夜も眠れなくなった——昼寝には、こういう「成功と失敗」がはっきりあります。分かれ目は体質ではなく長さと時間帯です。
 - [夏の午後、頭が回らないのは気のせいではない — 深くなる「午後の谷」の正体と立て直し方](https://rentalloungeomiya.com/articles/natsu-gogo-nemuke.html): 昼を過ぎたあたりから、文章が頭に入らない。同じ行を三度読む。メールの返信を書き出しては消す。夕方になるとなぜか少し戻ってくる——。この時間帯の失速は、意志の弱さでも夏バテという曖昧な何かでもありません。
 - [スマホは「見ていない時間」も集中力を奪う — 脳の「ブレインドレイン」現象と、今日からできる対策](https://rentalloungeomiya.com/articles/smartphone-brain.html): 仕事や勉強に集中したいとき、スマホを「見ないように」がんばっていませんか。実は、それでは足りない可能性があります。研究では、スマホが視界に置いてあるだけで、認知課題の成績が下がることが報告されています。
