@@ -6,7 +6,7 @@
 
 ## サイト情報
 
-- [新着記事一覧](https://rentalloungeomiya.com/): 全188本。10件ずつのページャー式
+- [新着記事一覧](https://rentalloungeomiya.com/): 全189本。10件ずつのページャー式
 - [月別アーカイブ](https://rentalloungeomiya.com/archive.html): 公開月ごとの一覧
 - [運営者情報](https://rentalloungeomiya.com/about.html): 運営主体・編集方針・免責
 - [現代を生きる"睡眠力"診断（無料）](https://shindan.rentalloungeomiya.com/): 8領域の設問に答えると夜の行動タイプが判定される自社診断。記事内のCTAはすべてここへ向かう
@@ -60,6 +60,7 @@
 
 ## 睡眠グッズ
 
+- [リカバリーウェアは高血圧・心臓病の人も着ていい？ — 6ブランドの注意書きを読んだ。磁石入りは別扱い](https://rentalloungeomiya.com/articles/recovery-wear-kouketsuatsu.html): 高血圧・心臓病でもリカバリーウェアは着ていい？6ブランドの注意書きを読み、磁石入りとの違いを整理した。
 - [BAKUNE（バクネ）を着てはいけない人はいる？ — 添付文書と公式FAQを読んだ。妊娠・持病・子どもの扱い](https://rentalloungeomiya.com/articles/bakune-kiteha-ikenai.html): BAKUNEを着てはいけない人は？添付文書と公式FAQを読み、妊娠・持病・ペースメーカー・子どもの扱いを整理した。
 - [リライブシャツを着てはいけない人はいる？ — 販売元の注意書きと添付文書を読んだ。心臓・妊娠は相談](https://rentalloungeomiya.com/articles/relive-shirt-kiteha-ikenai.html): リライブシャツを着てはいけない人は？販売元の注意書きと添付文書を読み、心臓・妊娠・肌の扱いを整理した。
 - [BAKUNE（バクネ）の布団の値段はいくら？ — 7種類×サイズ別の価格と、いま安く買える場所](https://rentalloungeomiya.com/articles/bakune-futon-nedan.html): BAKUNEの掛け布団7種類をサイズ別の価格で一覧に。公式・Amazon・楽天のどこが今安いかも比べた。
